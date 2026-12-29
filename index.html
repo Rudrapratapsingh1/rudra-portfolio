@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <meta name="viewport" content="widht=device-width, initial-scale=1.0"> 
     <title>Rudra's Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -9,13 +10,18 @@
 
     <nav>
         <h2>Rudra.</h2>
+        <button id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
 
-        <ul>
+        <ul id="navLinks">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
+
         <button id="themeToggle">Change Theme</button>
     </nav>
 
@@ -62,7 +68,35 @@
         </div>
     </section>
 
-    <section id="contact">
+<section id="projects">
+    <h1>My Projects</h1>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h2>Personal Portfolio</h2>
+            <p>My first personal portfolio website built using HTML, CSS and JavaScript.</p>
+            <button onclick="window.open('https://rudrapratapsingh1.github.io/rudra-portfolio/', '_blank')">
+    View Project
+</button>
+        </div>
+
+        <div class="skill-card">
+            <h2>Business Website</h2>
+            <p>A simple business website created to practise semantic HTML.</p>
+            <button>View Project</button>
+        </div>
+
+        <div class="skill-card">
+            <h2>Future Project</h2>
+            <p>More exciting projects coming soon.</p>
+            <button>View Project</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
         <p id="message">Feel free to contact me</p>
         <button id="changeText">Click Me</button>
         <h1>Contact Me</h1>
@@ -70,5 +104,9 @@
     </section>
 
 <script src="script.js"></script>
+<footer>
+    <p>@ 2026 Rudra Pratap Singh. All Rights Reserved.</p>
+    <p>Build with HTML,CSS & JavaScript.</p>
+</footer>
 </body>
 </html>

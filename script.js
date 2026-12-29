@@ -32,3 +32,18 @@ let themebutton = document.getElementById("themeToggle");
 themebutton.addEventListener("click",function(){
     document.body.classList.toggle("light-mode");
 });
+
+let menuButton = document.getElementById("menuToggle");
+let navLinks = document.getElementById("navLinks");
+
+menuButton.addEventListener("click",function(){
+    navLinks.classList.toggle("active");
+});
+
+let navItems = document.querySelectorAll("#navLinks a");
+
+navItems.forEach(function(item){
+    item.addEventListener("click",function(){
+        navLinks.classList.remove("active");
+    });
+});

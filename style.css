@@ -8,18 +8,32 @@ body {
 /* Navigation Bar */
 nav {
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
+    padding: 15px 8%;
+    background-color: #1f2937;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 nav h2 {
     color: #38bdf8;
 }
 
-ul {
+nav ul {
     display: flex;
+    align-items: center;
     list-style: none;
     gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul a{
+    font-size: 16px;
+    font-weight: 600;
+    transition: color 0.3s ease;
 }
 
 li {
@@ -50,11 +64,15 @@ button {
     padding: 12px 25px;
     border: none;
     border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
     cursor: pointer;
+    transition: all 0.3s ease;
 }
 
 button:hover {
     background-color: #facc15;
+    transform: translateY(-3px);
 }
 a {
     color: white;
@@ -117,6 +135,8 @@ section {
     width: 200px;
     border-radius: 12px;
     transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0,0, 0,0.2);
+    border: 1px solid #374151;
 }
 
 .skill-card h2 {
@@ -128,8 +148,9 @@ section {
 }
 
 .skill-card:hover {
-    transform: translateY(-10px);
+    transform: translateY(-8px);
     background-color: #27374d;
+    box-shadow: 0 10px 25px rgba(56,189,248,0.15);
 }
 nav {
     position: sticky;
@@ -204,8 +225,10 @@ nav {
 }
 
 .skill-card:hover {
-    transform: translateY(-8px);
-    background-color: #374151;
+    transform: translateY(-8px) scale(1.03);
+    background-color: #27374d;
+    box-shadow: 0 10px 25px rgba(56,189, 248, 0.2);
+    transition: all 0.3s ease;
 }
 
 .skill-card h2 {
@@ -279,4 +302,52 @@ body.light-mode #about p {
 
 body.light-mode #about h1 {
     color: #0284c7;
+}
+/* Mobile Navigation */
+
+#menuToggle {
+    display: none;
+    font-size: 24px;
+    padding: 8px 14px;
+}
+
+@media (max-width: 768px){
+    #menuToggle {
+        display: block;
+    }
+}
+
+@media(max-width: 768px){
+    #navLinks{
+        display: none;
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    #navLinks.active{
+        display: flex;
+    }
+}
+
+#projects {
+    text-align: center;
+    padding: 80px 8%;
+}
+
+#projects h1 {
+    margin-bottom: 30px;
+}
+
+footer{
+    text-align: center;
+    padding:25px;
+    background-color: #1f2937;
+    color: #9ca3af;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+footer p{
+    margin: 8px 0;
 }
