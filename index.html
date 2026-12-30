@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <meta name="viewport" content="widht=device-width, initial-scale=1.0"> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
     <title>Rudra's Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -76,14 +77,24 @@
         <div class="skill-card">
             <h2>Personal Portfolio</h2>
             <p>My first personal portfolio website built using HTML, CSS and JavaScript.</p>
-            <button onclick="window.open('https://rudrapratapsingh1.github.io/rudra-portfolio/', '_blank')">
-    View Project
-</button>
+            <a href="https://rudrapratapsingh1.github.io/rudra-portfolio/" 
+            target="_blank"
+            rel="noopener noreferrer">
+            Live Demo
+        </a>
+
+        <a href="https://github.com/Rudrapratapsingh1/rudra-portfolio"
+        target="_blank"
+        rel="noopener noreferrer">
+        Source Code
+        </a>
         </div>
 
         <div class="skill-card">
             <h2>Business Website</h2>
-            <p>A simple business website created to practise semantic HTML.</p>
+            <p>A responsive business landing page built using HTML.
+                It includes navigation, services, about and contact sections.
+            </p>
             <button>View Project</button>
         </div>
 
@@ -100,7 +111,11 @@
         <p id="message">Feel free to contact me</p>
         <button id="changeText">Click Me</button>
         <h1>Contact Me</h1>
-        <p>Email: rp5087836@gmail.com</p>
+        <p>Email:
+            <a href="mailto:rp5087836@gmail.com">
+                rp5087836@gmail.com
+            </a>
+        </p>
     </section>
 
 <script src="script.js"></script>
